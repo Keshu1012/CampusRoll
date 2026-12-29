@@ -1,0 +1,14 @@
+{
+  "name": "campus-roll",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "5.2.1",
+    "mongodb": "^6.15.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
